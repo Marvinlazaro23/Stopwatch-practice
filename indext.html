@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link rel="stylesheet" href="/Stopwatch-Example/style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" />
+</head>
+<body>
+    
+    <div class="container">
+        <header>
+            <h1>Stopwatch & Lap Timer</h1>
+            <div class="theme-toggle">
+                <i class="fas fa-moon"></i>
+                <label class="switch">
+                    <input type="checkbox" class="theme-switch">
+                    <span class="slider round"></span>
+                </label>
+                <i class="fas fa-sun"></i>
+            </div>
+        </header>
+        
+        <main>
+            <div class="container__stopwatch">00:00:00:00</div>
+
+            <div class="stopwatch--controls">
+                <button class="stopwatch--btn start" type="button"><i class="fa-solid fa-play"></i> Start</button>
+                <button class="stopwatch--btn lap" type="button" disabled><i class="fa-solid fa-flag"></i> Lap</button>
+                <button class="stopwatch--btn reset" type="button"><i class="fa-solid fa-arrow-rotate-left"></i> Reset</button>
+            </div>
+
+
+            <div class="stats__container">
+                <div class="stat--card">
+                    <span class="stat--value fastest-lap" id="fastest-lap">--:--:--.--</span>
+                    <span class="stat--label">Fastest Lap</span>
+                </div>
+                <div class="stat--card">
+                    <span class="stat--value slowest-lap" id="slowest-lap">--:--:--.--</span>
+                    <span class="stat--label">Slowest Lap</span>
+                </div>
+                <div class="stat--card">
+                    <span class="stat--value average-lap" id="average-lap">--:--:--.--</span>
+                    <span class="stat--label">Average Lap</span>
+                </div>
+            </div>
+
+            <div class="laps__container">
+                <div class="laps--header">
+                    <h2>Lap History</h2>
+                    <button id="export-btn" class="btn small">
+                        <i class="fas fa-download"></i> Export CSV
+                    </button>
+                </div>
+                <div id="laps-list" class="laps--list">
+                    <div class="empty--state">
+                        <i class="fas fa-flag"></i>
+                        <p>Your lap times will appear here</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+    </div>
+
+    <script src="/Stopwatch-Example/index.js"></script>
+</body>
+</html>
